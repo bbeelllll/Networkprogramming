@@ -1,0 +1,35 @@
+package enshu11;
+
+import java.awt.*;
+import java.awt.geom.*;
+
+public class Dot extends Figure {
+
+    double size = 10.0;
+    Ellipse2D f;
+
+    @Override
+    public void paint(Graphics2D g) {
+        // 現在位置を中心とする小さな円を作成
+        f = new Ellipse2D.Double(
+                x - size / 2,
+                y - size / 2,
+                size,
+                size
+        );
+
+        g.setStroke(
+                new BasicStroke(
+                        2.0f,
+                        BasicStroke.CAP_ROUND,
+                        BasicStroke.JOIN_ROUND
+                )
+        );
+
+        g.setPaint(color);
+        g.draw(f);
+
+        // 塗りつぶす場合
+        // g.fill(f);
+    }
+}
