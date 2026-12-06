@@ -17,7 +17,7 @@ public class Paint4 extends JFrame {
         Paint4 p = new Paint4();
         PaintCanvas canvas;
 
-        // コマンドライン引数で読み込むファイル名を受け取る
+        // コマンドライン引数で読み込むファイル名
         String fname = null;
 
         if (args.length == 1) {
